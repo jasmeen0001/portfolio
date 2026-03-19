@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+  <script>
+    function toggleMenu() {
+      const menu = document.querySelector(".menu-links");
+      menu.classList.toggle("open");
+      icon.classList.toggle("open");
+      document.body.classList.toggle("menu-open"); // Prevent scroll underneath
+    }
+  </script>
+</head>
+
+<body>
+  <!-- ------------------NAVBAR------------------------------ -->
+  <nav id="desktop-nav">
+    <div class="logo">
+      <img src="assets/logo2.png" alt="Logo" class="logo-img" />
+    </div>
+    <div>
+      <!-- Desktop -->
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- ----------------ABOUT SECTION--------------------------------- -->
+  <section id="about">
+    <p class="section__text__p1" data-aos="fade-right">
+      Aspiring Software Developer | Former IIT Intern | CSE
+      B.Tech CSE '24 | M.Eng '25
+    </p>
+    <h1 class="title"><span class="dynamic-title" id="name-about"></span></h1>
+
+    <div class="section-container">
+      <div class="section__pic-container">
+        <img src="./assets/pp.jpg" alt="Profile picture" class="about-pic" />
+      </div>
+      <div class="about-details-container">
+        <div class="about-containers">
+          <!-- <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>Experience</h3>
+              <p>
+                6 Months Internship <br />Frontend Development using Flutter
+              </p>
+            </div> -->
+          <div class="details-container">
+            <img src="./assets/education.png" alt="Education icon" class="icon" />
+            <h3>Education</h3>
+            <p>
+              <b><i>Bachelors in Computer Science and Engineering <br />
+                  ~ Punjab Technical University</i></b> <br><br>
+
+              <b><i>Master of Engineering in Electrical and Computer Engineering (Software Specialization) <br />
+                  ~ University of Calgary, Canada</i></b>
+            </p>
+          </div>
+        </div>
+
+        <div class="text-container">
+          <p style="margin-bottom: 20px">
+            Software Developer with a strong academic background in Computer Science and Engineering and a Master’s
+            specialization in Software Engineering.
+            Gained hands-on experience through an internship at IIT Ropar and professional experience as a Software
+            Engineer at Urban Systems, Calgary.
+            Skilled in full-stack development with expertise in HTML, CSS, JavaScript, React, Node.js, and databases
+            including MySQL and MongoDB, along with experience in Flutter for mobile applications.
+            Passionate about building scalable, user-friendly applications and seeking opportunities to contribute to
+            impactful, real-world projects.
+          </p>
+        </div>
+        <div class="btn-container">
+          <button class="btn btn-color-1" onclick="window.open('./assets/Jasmeen_Kaur_Resume_Software_Engineer.pdf')">
+            Resume
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ---------------EXPERIENCE SECTION----------------------- -->
+  <section id="experience">
+  <p class="section__text__p1" data-aos="fade-up">Explore My</p>
+  <h1 class="title" data-aos="fade-down">Experience</h1>
+  <div class="experience-details-container experience-column">
+    <div class="about-containers">
+
+      <!-- Software Engineer -->
+      <div class="experience-container" data-aos="fade-right" data-aos-delay="100">
+        <div class="experience-headings">
+          <h2 class="experience-sub-title">Software Engineer</h2>
+          <h4 class="experience-sub-title2">
+            Urban Systems Ltd., Calgary, Canada
+            <a href="#"><img src="./assets/link.png" alt="" width="15" height="15" /></a>
+            | Jan 2025 – Dec 2025
+          </h4>
+        </div>
+        <div class="experience-bullets-container">
+          <ul>
+            <li>
+              Contributed to the development of a web-based asset management system used by local government organizations.
+            </li>
+            <li>
+              Built and enhanced full-stack features using React, Python, and REST APIs.
+            </li>
+            <li>
+              Worked with relational databases to manage structured municipal and infrastructure data.
+            </li>
+            <li>
+              Collaborated in agile teams, participating in sprint planning, code reviews, and cross-functional discussions.
+            </li>
+            <li>
+              Improved system performance, usability, and maintainability through debugging and optimization.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Frontend Engineer -->
+      <div class="experience-container" data-aos="fade-left" data-aos-delay="100">
+        <div class="experience-headings">
+          <h2 class="experience-sub-title">Frontend Engineer (Live Projects)</h2>
+          <h4 class="experience-sub-title2">
+            iHub AWaDH, IIT Ropar
+            <a href="https://ihub-awadh.in/"><img src="./assets/link.png" alt="" width="15" height="15" /></a>
+            | Sep 2023 – June 2024
+          </h4>
+        </div>
+        <div class="experience-bullets-container">
+          <ul>
+            <li>
+              Developed responsive and user-friendly web interfaces to visualize real-time environmental system data.
+            </li>
+            <li>
+              Integrated frontend components with backend services using REST APIs.
+            </li>
+            <li>
+              Improved UI/UX through performance optimization, debugging, and layout enhancements.
+            </li>
+            <li>
+              Collaborated with research and engineering teams to deliver project milestones efficiently.
+            </li>
+            <li>
+              Utilized technologies including React, Flutter, JavaScript, HTML, CSS, and PostgreSQL.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Administrative Role -->
+      <div class="experience-container" data-aos="fade-right" data-aos-delay="100">
+        <div class="experience-headings">
+          <h2 class="experience-sub-title">Administrative & Operational Specialist</h2>
+          <h4 class="experience-sub-title2">
+            Peakridge Group
+            <a href="#"><img src="./assets/link.png" alt="" width="15" height="15" /></a>
+            | Dec 2025 – Present
+          </h4>
+        </div>
+        <div class="experience-bullets-container">
+          <ul>
+            <li>
+              Managed documentation, invoicing, and structured data entry for internal operations.
+            </li>
+            <li>
+              Supported data workflows similar to enterprise and municipal systems.
+            </li>
+            <li>
+              Improved operational efficiency and accuracy through organized system coordination.
+            </li>
+            <li>
+              Assisted in maintaining structured records and process optimization.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Retail Experience -->
+      <div class="experience-container" data-aos="fade-left" data-aos-delay="100">
+        <div class="experience-headings">
+          <h2 class="experience-sub-title">Retail Sales & Customer Service Associate</h2>
+          <h4 class="experience-sub-title2">
+            La Vie en Rose | Bikini Village (Calgary, Canada)
+            <a href="#"><img src="./assets/link.png" alt="" width="15" height="15" /></a>
+          </h4>
+        </div>
+        <div class="experience-bullets-container">
+          <ul>
+            <li>
+              Delivered personalized customer service and assisted in driving sales performance.
+            </li>
+            <li>
+              Handled transactions efficiently while maintaining high customer satisfaction.
+            </li>
+            <li>
+              Supported store operations, merchandising, and visual presentation standards.
+            </li>
+            <li>
+              Thrived in fast-paced retail environments, managing multiple responsibilities effectively.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- ------------------SKILLS SECTION------------------------------ -->
+  <section id="skills">
+  <p class="section__text__p1" data-aos="fade-right">What I Know</p>
+  <h1 class="title" data-aos="fade-left">Skills</h1>
+  <div class="experience-details-container">
+    <div class="skills-containers">
+
+      <!-- Languages -->
+      <div class="skills-details-container" style="--delay: 0.3s" data-aos="fade-right" data-aos-delay="400">
+        <h2 class="experience-sub-title">Languages</h2>
+        <div class="article-container">
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>JavaScript</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Python</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Java</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>C++</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>HTML</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>CSS</h3></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Frameworks & Technologies -->
+      <div class="skills-details-container" style="--delay: 0.3s" data-aos="fade-right" data-aos-delay="400">
+        <h2 class="experience-sub-title">Frameworks & Technologies</h2>
+        <div class="article-container">
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>React.js</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Node.js</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Express.js</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Flutter</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>REST APIs</h3></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Databases -->
+      <div class="skills-details-container" style="--delay: 0.3s" data-aos="fade-right" data-aos-delay="400">
+        <h2 class="experience-sub-title">Databases</h2>
+        <div class="article-container">
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>PostgreSQL</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>MySQL</h3></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Tools & Practices -->
+      <div class="skills-details-container" style="--delay: 0.3s" data-aos="fade-right" data-aos-delay="400">
+        <h2 class="experience-sub-title">Tools & Practices</h2>
+        <div class="article-container">
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Git & GitHub</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Postman</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Agile / Scrum</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Object-Oriented Programming</h3></div>
+          </article>
+          <article>
+            <img src="./assets/checkmark.png" class="icon" />
+            <div><h3>Debugging & Troubleshooting</h3></div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>f9
+  <!-- ------------------CERTIFICATES SECTION------------------------------ -->
+  <section id="certificates">
+    <p class="section__text__p1" data-aos="fade-up">My Achievements</p>
+    <h1 class="title" data-aos="fade-down">Certificates</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+        <div class="details-container color-container">
+          <h3>Front-End Web Development Intern, i-Hub AWaDH, IIT Ropar</h3>
+          <a href="https://drive.google.com/file/d/1_NIK4bB8xy63mgw8HqgTjQg-dD-OrxQR/view?usp=sharing"
+            target="_blank">View Certificate</a>
+        </div>
+        <div class="details-container color-container">
+          <h3>Complete Bootcamp Frpm Zero to Hero in Python </h3>
+          <a href="https://drive.google.com/file/d/161IBhX4oQqDp9vtLwivIV9bbEi1s8HZw/view?usp=sharing"
+            target="_blank">View Certificate</a>
+        </div>
+        <div class="details-container color-container">
+          <h3>Java Programming Trainee – ThinkNEXT Technologies Pvt. Ltd. </h3>
+          <a href="https://drive.google.com/file/d/1okK9oTgmiLzvtnDODjyLSA5ZHVksKs_5/view?usp=sharing"
+            target="_blank">View Certificate</a>
+        </div>
+      </div>
+       </div>
+        <div class="details-container color-container">
+          <h3>Spoken English Trainee – ThinkNEXT Technologies Pvt. Ltd. </h3>
+          <a href="https://drive.google.com/file/d/1b_WgTm6vcOjv4Vmt0BsawIvf-NXCkJSK/view?usp=sharing"
+            target="_blank">View Certificate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ------------------PROJECTS SECTION------------------------------------ -->
+  <section id="projects">
+    <p class="section__text__p1">Browse My Recent</p>
+    <h1 class="title">Projects</h1>
+    <div class="experience-details-container">
+      <div class="about-containers">
+          <div class="details-container color-container">
+              <div class="article-container">
+                  <a href="d-care.html" aria-label="View D-Care Project">
+                      <img src="./assets/d-care.png" alt="D-Care" class="project-img full-width-img" />
+                  </a>
+              </div>
+          </div>
+          <div class="details-container color-container">
+              <div class="article-container">
+                  <a href="acmeplex.html" aria-label="View AcmePlex Project">
+                      <img src="./assets/acmeplex.png" alt="AcmePlex" class="project-img full-width-img" />
+                  </a>
+              </div>
+          </div>
+          <div class="details-container color-container">
+              <div class="article-container">
+                  <a href="helio.html" aria-label="View Helio Project">
+                      <img src="./assets/helio.png" alt="Helio" class="project-img full-width-img" />
+                  </a>
+              </div>
+          </div>
+          <div class="details-container color-container">
+              <div class="article-container">
+                  <a href="car-track.html" aria-label="View CarTrack Project">
+                      <img src="./assets/car-track.png" alt="CarTrack" class="project-img full-width-img" />
+                  </a>
+              </div>
+          </div>
+          <div class="details-container color-container">
+              <div class="article-container">
+                  <a href="sign-sense.html" aria-label="View SignSense Project">
+                      <img src="./assets/sign-sense.png" alt="SignSense" class="project-img full-width-img" />
+                  </a>
+              </div>
+          </div>
+      </div>
+    </div>
+    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='#contact'" />
+  </section>
+
+
+  <!-- -------------------CONTACT SECTION------------------------- -->
+   <section id="contact">
+    <p class="section__text__p1">Get in Touch</p>
+    <h1 class="title">Contact Me</h1>
+    <div class="contact-info-upper-container">
+      <div class="contact-info-container">
+        <p>
+          <a href="mailto:jasmeensohi001@gmail.com"><img src="./assets/email.png" alt="Email icon"
+              class="icon contact-icon email-icon" /></a>
+        </p>
+      </div>
+      <div class="contact-info-container">
+        <p>
+          <a href="https://www.linkedin.com/in/jasmeen-kaur-1259912b6/"><img src="./assets/linkedin.png"
+              alt="LinkedIn icon" class="icon contact-icon" /></a>
+        </p>
+      </div>
+      <div class="contact-info-container">
+        <p>
+          <a href="https://github.com/jasmeen0001"><img src="./assets/github.png" alt="github icon"
+              class="icon contact-icon" /></a>
+        </p>
+      </div>
+      <div class="contact-info-container">
+        <p>
+          <a href="https://www.instagram.com/jasmeensohi_001/?next=%2F"><img src="./assets/instagram.png"
+              alt="instagram icon" class="icon contact-icon" /></a>
+        </p>
+      </div>
+      <div class="contact-info-container">
+        <p>
+          <a href="https://x.com/jasmeensohi_001"><img src="./assets/twitter.png" alt="X icon"
+              class="icon contact-icon" /></a>
+        </p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <nav>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <!-- <li><a href="#contact">Contact</a></li> -->
+        </ul>
+      </div>
+    </nav>
+  </footer>
+  <script>
+    const nameText = "Jasmeen Kaur";
+
+    function typeWriter(id, text, speed) {
+      let i = 0;
+      const element = document.getElementById(id);
+      function typing() {
+        if (i < text.length) {
+          element.innerHTML += text.charAt(i);
+          i++;
+          setTimeout(typing, speed);
+        }
+      }
+      typing();
+    }
+
+    window.onload = () => {
+      typeWriter("name-about", nameText, 120);
+    };
+  </script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,  // animation duration in ms
+      once: true      // animate only once when scrolling down
+    });
+  </script>
+
+  <script>
+    async function loadGitHubCard(containerId, username, repo) {
+      try {
+        const res = await fetch(`https://api.github.com/repos/${username}/${repo}`);
+        const data = await res.json();
+
+        const card = `
+        <div style="
+          border: 1px solid #ccc;
+          border-radius: 10px;
+          padding: 1rem;
+          max-width: 400px;
+          font-family: 'Poppins', sans-serif;
+          box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+          margin-bottom: 1rem;
+        ">
+          <img src="https://opengraph.githubassets.com/1/${username}/${repo}" 
+               alt="${repo}" style="width: 100%; border-radius: 10px;">
+          <h3><a href="${data.html_url}" target="_blank">${data.full_name}</a></h3>
+          <p>${data.description || "No description available."}</p>
+          <p><strong>📝 Language:</strong> ${data.language || "N/A"}</p>
+        </div>
+      `;
+        document.getElementById(containerId).innerHTML = card;
+      } catch (err) {
+        console.error(`Failed to load ${repo}:`, err);
+      }
+    }
+  </script>
+
+
+</body>
+
+</html>
